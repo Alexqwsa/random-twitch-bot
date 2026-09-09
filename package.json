@@ -1,0 +1,23 @@
+{
+  "name": "ithibuht",
+  "version": "0.0.1",
+  "description": "just a random twitch bot",
+  "main": "bot.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alexqwsa/random-twitch-bot.git"
+  },
+  "author": "alexqwsa",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Alexqwsa/random-twitch-bot/issues"
+  },
+  "homepage": "https://github.com/Alexqwsa/random-twitch-bot#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "ws": "^8.21.2"
+  }
+}
